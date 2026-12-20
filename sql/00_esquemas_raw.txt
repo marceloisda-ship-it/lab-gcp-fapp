@@ -1,0 +1,13 @@
+Esquemas para cargar los CSV a raw desde la consola de BigQuery
+(Crear tabla > Subir > CSV > Esquema: Editar como texto > Filas de encabezado que se omitirán: 1)
+
+raw.beneficiarios
+id_beneficiario:STRING,rut:STRING,sexo:STRING,fecha_nacimiento:STRING,region:STRING,meses_cotizados:STRING,fecha_pension:STRING
+
+raw.pagos
+id_pago:STRING,rut_beneficiario:STRING,periodo:STRING,fecha_pago:STRING,monto_uf:STRING,monto_clp:STRING,estado_pago:STRING,medio_pago:STRING,entidad_pagadora:STRING
+
+raw.uf
+periodo:STRING,valor_uf:STRING
+
+Todo se carga como STRING: raw guarda los datos tal como llegan y los tipos se resuelven en staging.
